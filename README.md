@@ -10,6 +10,7 @@ On a synthetic history of **65,536 observations across 128 components**, correct
 
 ## Demo
 View the Interactive Demo [GitHub Pages](https://urbainm.github.io/Janus/demo/index.html)
+Does not demonstrate much, functionality has been redacted.  Contact urbain@uiowa.edu, framework passes comprehensive tests for reversibility and quantum compatibility.
 
 ## Run locally
 
