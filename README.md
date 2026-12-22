@@ -8,6 +8,9 @@ On a synthetic history of **65,536 observations across 128 components**, correct
 
 ![Three binary components begin with eight possible states. Reports narrow the set to three. Reverse playback restores all eight.](assets/replay.gif)
 
+## Demo
+View the Interactive Demo [GitHub Pages](https://urbainm.github.io/Janus/demo/index.html)
+
 ## Run locally
 
 Download and extract the repository. Open [demo/index.html](demo/index.html) in a modern browser with JavaScript enabled. GitHub displays the file as source. The local copy runs offline without a server or installation.
