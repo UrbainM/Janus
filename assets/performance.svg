@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480"><title>Median first correction time and retained allocation at 128 components</title><rect width="1200" height="480" rx="18" fill="#0e151e"/>
+<text x="38" y="46" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#f5faff" text-anchor="start">Historical correction</text>
+<text x="38" y="81" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#a7bbcc" text-anchor="start">Median time · logarithmic scale</text>
+<text x="768" y="46" font-family="DejaVu Sans, sans-serif" font-size="28" fill="#f5faff" text-anchor="start">Retained memory</text>
+<text x="768" y="81" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#a7bbcc" text-anchor="start">65,536 observations · linear scale</text>
+<path d="M734 30 L734 399" fill="none" stroke="#2a3a49" stroke-width="1"/>
+<path d="M132 335.84 L565 335.84" fill="none" stroke="#2a3a49" stroke-width="1"/>
+<text x="116" y="341.84" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="end">10 µs</text>
+<path d="M132 278.84 L565 278.84" fill="none" stroke="#2a3a49" stroke-width="1"/>
+<text x="116" y="284.84" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="end">100 µs</text>
+<path d="M132 221.84 L565 221.84" fill="none" stroke="#2a3a49" stroke-width="1"/>
+<text x="116" y="227.84" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="end">1 ms</text>
+<path d="M132 164.84 L565 164.84" fill="none" stroke="#2a3a49" stroke-width="1"/>
+<text x="116" y="170.84" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="end">10 ms</text>
+<text x="148" y="388" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="middle">16</text>
+<text x="285" y="388" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="middle">256</text>
+<text x="422" y="388" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="middle">4,096</text>
+<text x="559" y="388" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="middle">65,536</text>
+<path d="M148 342.22 L285 332.88" fill="none" stroke="#61e7ed" stroke-width="3"/>
+<path d="M285 332.88 L422 326.78" fill="none" stroke="#61e7ed" stroke-width="3"/>
+<path d="M422 326.78 L559 322.25" fill="none" stroke="#61e7ed" stroke-width="3"/>
+<circle cx="148" cy="342.22" r="6" fill="#61e7ed"/>
+<circle cx="285" cy="332.88" r="6" fill="#61e7ed"/>
+<circle cx="422" cy="326.78" r="6" fill="#61e7ed"/>
+<circle cx="559" cy="322.25" r="6" fill="#61e7ed"/>
+<text x="576" y="328.25" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#61e7ed" text-anchor="start">17.319 µs</text>
+<text x="768" y="162" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#61e7ed" text-anchor="start">JANUS</text>
+<text x="1155" y="162" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#f5faff" text-anchor="end">30.95 MB</text>
+<path d="M768 194 L1155 194" fill="none" stroke="#233241" stroke-width="16"/>
+<path d="M768 194 L1155.0 194" fill="none" stroke="#61e7ed" stroke-width="16"/>
+<path d="M44 438 L74 438" fill="none" stroke="#61e7ed" stroke-width="4"/>
+<text x="86" y="444" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#f5faff" text-anchor="start">JANUS</text>
+<path d="M148 300.13 L285 269.46" fill="none" stroke="#be9aff" stroke-width="3"/>
+<path d="M285 269.46 L422 206.74" fill="none" stroke="#be9aff" stroke-width="3"/>
+<path d="M422 206.74 L559 133.39" fill="none" stroke="#be9aff" stroke-width="3"/>
+<circle cx="148" cy="300.13" r="6" fill="#be9aff"/>
+<circle cx="285" cy="269.46" r="6" fill="#be9aff"/>
+<circle cx="422" cy="206.74" r="6" fill="#be9aff"/>
+<circle cx="559" cy="133.39" r="6" fill="#be9aff"/>
+<text x="576" y="139.39" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#be9aff" text-anchor="start">35.631 ms</text>
+<text x="768" y="280" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#be9aff" text-anchor="start">Symbolic counts</text>
+<text x="1155" y="280" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#f5faff" text-anchor="end">4.73 MB</text>
+<path d="M768 312 L1155 312" fill="none" stroke="#233241" stroke-width="16"/>
+<path d="M768 312 L827.1093038035792 312" fill="none" stroke="#be9aff" stroke-width="16"/>
+<path d="M189 438 L219 438" fill="none" stroke="#be9aff" stroke-width="4"/>
+<text x="231" y="444" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#f5faff" text-anchor="start">Symbolic counts</text>
+<text x="768" y="385" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="start">Traced allocations after construction</text>
+<text x="1155" y="444" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a7bbcc" text-anchor="end">128 components   /   Synthetic observations</text></svg>

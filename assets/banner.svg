@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 410" width="1400" height="410" role="img" aria-labelledby="title desc">
+<title id="title">JANUS — Reversible Computational Intelligence for Infrastructure Defense</title>
+<desc id="desc">Eight vertices of a cube illustrate all current configurations of three binary components before evidence arrives.</desc>
+<defs>
+ <radialGradient id="light"><stop stop-color="#133846"/><stop offset="1" stop-color="#0c121a"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#5ef3ff" stop-opacity=".6"/><stop offset="1" stop-color="#00e7ff" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7695b0" opacity=".28"/></pattern>
+ <g id="point"><circle r="29" fill="url(#glow)"/><circle r="12" fill="none" stroke="#67efff" opacity=".46"/><circle r="6.5" fill="#8ff8ff"/></g>
+</defs>
+<rect width="1400" height="410" rx="19" fill="#0c121a"/>
+<ellipse cx="1080" cy="201" rx="320" ry="200" fill="url(#light)"/>
+<rect x="805" y="14" width="570" height="382" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<path d="M68 65h42" stroke="#56e7ed" stroke-width="3"/>
+<text x="126" y="71" font-family="monospace" font-size="17" fill="#63e6ec" letter-spacing="3">RESEARCH DEMONSTRATION</text>
+<text x="58" y="222" font-weight="700" font-size="146" letter-spacing="12" fill="#f4faff">JANUS</text>
+<text x="66" y="294" font-size="36" fill="#daebf4">Reversible Computational Intelligence</text>
+<text x="66" y="342" font-size="36" fill="#daebf4">for Infrastructure Defense</text>
+</g>
+<g fill="none" stroke="#b79bff" opacity=".7" stroke-width="1.5">
+<path d="M849 255Q910 415 1190 310T1299 114" stroke-dasharray="5 7"/>
+<path d="M1280 105l19 9-6 19"/>
+</g>
+<g stroke-width="2" stroke-linejoin="round">
+<path d="M934 134l122-99 187 76-122 99z" fill="#36cadc" fill-opacity=".09" stroke="#73f3ff"/>
+<path d="M934 134v159l187 76V210z" fill="#34cbec" fill-opacity=".055" stroke="#57cedc"/>
+<path d="M1121 210l122-99v159l-122 99z" fill="#47deee" fill-opacity=".12" stroke="#70e8ef"/>
+<path d="M1056 35v159l-122 99m122-99 187 76" fill="none" stroke="#4bbfce" stroke-dasharray="6 6"/>
+</g>
+<g xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="#point" x="934" y="134"/><use xlink:href="#point" x="1056" y="35"/><use xlink:href="#point" x="1243" y="111"/><use xlink:href="#point" x="1121" y="210"/><use xlink:href="#point" x="934" y="293"/><use xlink:href="#point" x="1056" y="194"/><use xlink:href="#point" x="1243" y="270"/><use xlink:href="#point" x="1121" y="369"/></g>
+</svg>
